@@ -11,9 +11,10 @@ html {
 
 body {
   font-family: 'Inter', sans-serif;
-  background-color: #0f172a;
-  color: #f1f5f9;
+  background-color: var(--background);
+  color: var(--text);
   line-height: 1.6;
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 /* Variables (Material Theme) */
@@ -21,14 +22,30 @@ body {
   --primary: #3b82f6;
   --primary-hover: #2563eb;
   --secondary: #a78bfa;
+
   --background: #0f172a;
   --surface: #1e293b;
   --surface-light: #334155;
+
   --text: #f1f5f9;
   --text-muted: #94a3b8;
+
   --radius: 12px;
   --shadow-1: 0 2px 8px rgba(0, 0, 0, 0.2);
   --shadow-2: 0 6px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* Light Theme */
+body.light-mode {
+  --background: #f8fafc;
+  --surface: #ffffff;
+  --surface-light: #e2e8f0;
+
+  --text: #0f172a;
+  --text-muted: #475569;
+
+  --shadow-1: 0 2px 8px rgba(0, 0, 0, 0.05);
+  --shadow-2: 0 6px 20px rgba(0, 0, 0, 0.1);
 }
 
 /* Layout Utilities */
@@ -318,4 +335,20 @@ body {
   .contact-wrapper {
     flex-direction: column;
   }
+}
+.theme-toggle {
+  background: var(--surface);
+  border: none;
+  color: var(--text);
+  padding: 8px 12px;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s ease;
+  margin-left: 15px;
+}
+
+.theme-toggle:hover {
+  background: var(--primary);
+  color: white;
 }

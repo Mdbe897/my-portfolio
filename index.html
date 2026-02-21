@@ -8,6 +8,12 @@
   <meta name="keywords" content="Frontend Developer, MERN, HTML, CSS, JavaScript, Web Developer, Portfolio" />
   <meta name="author" content="Mohamed Be" />
 
+  <!-- Open Graph -->
+  <meta property="og:title" content="Mohamed Be | Frontend Developer Portfolio" />
+  <meta property="og:description" content="Frontend Developer transitioning into MERN Stack. View my projects and experience." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/preview.png" />
+
   <!-- Favicon -->
   <link rel="icon" href="favicon.ico" type="image/x-icon" />
 
@@ -17,7 +23,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 
   <!-- CSS -->
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="css/style.css" />
 
   <title>Mohamed Be | Frontend Developer</title>
 </head>
@@ -38,7 +44,9 @@
         <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-
+<button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+  🌙
+</button>
       <button class="menu-toggle" aria-label="Toggle Menu">
         ☰
       </button>
@@ -51,7 +59,7 @@
     <div class="container hero-content">
       <div class="hero-text">
         <h1>Hi, I'm <span class="highlight">Mohamed</span></h1>
-        <h2>Frontend Developer | Future MERN Developer</h2>
+        <h2>Frontend Developer | Learning MERN Developement</h2>
         <p>
           I build responsive, SEO-friendly websites and manage full deployment from domain to production.
         </p>
@@ -163,7 +171,7 @@
       <div class="projects-grid">
 
         <div class="project-card">
-          <img src="project1.jpg" alt="Project Screenshot" />
+          <img src="assets/images/projects/project1.jpg" alt="Project Screenshot" />
           <div class="project-info">
             <h3>Project Title</h3>
             <p>Short description of the project and technologies used.</p>
@@ -215,6 +223,6 @@
 
 
   <!-- JavaScript -->
-  <script src="main.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
