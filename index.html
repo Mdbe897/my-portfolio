@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic Meta -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mohamed Be - Frontend Developer transitioning into MERN Stack. Building responsive and SEO-friendly web applications." />
+  <meta name="keywords" content="Frontend Developer, MERN, HTML, CSS, JavaScript, Web Developer, Portfolio" />
+  <meta name="author" content="Mohamed Be" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <title>Mohamed Be | Frontend Developer</title>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header class="header">
+    <nav class="navbar container">
+      <div class="logo">
+        <a href="#home">Mohamed Be</a>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="menu-toggle" aria-label="Toggle Menu">
+        ☰
+      </button>
+    </nav>
+  </header>
+
+
+  <!-- Hero -->
+  <section id="home" class="hero section">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>Hi, I'm <span class="highlight">Mohamed</span></h1>
+        <h2>Frontend Developer | Future MERN Developer</h2>
+        <p>
+          I build responsive, SEO-friendly websites and manage full deployment from domain to production.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary-btn">View Projects</a>
+          <a href="cv.pdf" class="btn secondary-btn" download>Download Resume</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="picture.jpg" alt="Hero Picture" />
+      </div>
+    </div>
+  </section>
+
+
+  <!-- About -->
+  <section id="about" class="about section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+
+      <p>
+        I am a web developer with strong foundations in HTML, CSS, and JavaScript.
+        I have experience building and deploying websites using CMS platforms,
+        managing domains, hosting, and SEO optimization.
+      </p>
+
+      <p>
+        Currently expanding my expertise into full-stack development with the MERN stack.
+      </p>
+
+      <div class="about-stats">
+        <div class="stat">
+          <h3>2+ Years</h3>
+          <p>Website Experience</p>
+        </div>
+
+        <div class="stat">
+          <h3>5+</h3>
+          <p>Websites Launched</p>
+        </div>
+
+        <div class="stat">
+          <h3>SEO</h3>
+          <p>Optimization</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Skills -->
+  <section id="skills" class="skills section">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <h3>Frontend</h3>
+          <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>Responsive Design</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <h3>CMS</h3>
+          <ul>
+            <li>WordPress</li>
+            <li>Drupal</li>
+            <li>Joomla</li>
+            <li>MediaWiki</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <h3>Deployment</h3>
+          <ul>
+            <li>Domain Setup</li>
+            <li>Hosting</li>
+            <li>SSL Configuration</li>
+            <li>Website Migration</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <h3>SEO</h3>
+          <ul>
+            <li>On-page SEO</li>
+            <li>Meta Tags</li>
+            <li>Performance Basics</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Projects -->
+  <section id="projects" class="projects section">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <img src="project1.jpg" alt="Project Screenshot" />
+          <div class="project-info">
+            <h3>Project Title</h3>
+            <p>Short description of the project and technologies used.</p>
+            <div class="project-links">
+              <a href="#" class="btn small-btn">Live Demo</a>
+              <a href="#" class="btn small-btn">GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Here I will add more projects -->
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Contact -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <h2 class="section-title">Contact Me</h2>
+
+      <div class="contact-wrapper">
+
+        <div class="contact-info">
+          <p>Email: b.mohamed897@email.com</p>
+          <p>GitHub: github.com/Mdbe897</p>
+          <p>LinkedIn: linkedin.com/in/mohamed-belhsin-296b12266</p>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <textarea name="message" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn primary-btn">Send Message</button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Mohamed Be. Built with HTML, CSS & JavaScript.</p>
+    </div>
+  </footer>
+
+
+  <!-- JavaScript -->
+  <script src="main.js"></script>
+</body>
+</html>
